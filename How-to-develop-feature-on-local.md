@@ -1,5 +1,5 @@
 # Directory structure
-Make symlink to `src/`, and rewrite `ghcr.io/hayas1/devcontainer-features/` to `./src/` in `devcontainer.json`.
+Make symlink to `src/`, and replace `ghcr.io/hayas1/devcontainer-features/` with `./src/` in `devcontainer.json`.
 Optional, add `"overrideFeatureInstallOrder"` section in `devcontainer.json`.
 ```
 .
@@ -21,7 +21,7 @@ Local feature's resolved path must be a child of the `.devcontainer/` folder.
 ## Rewrite features in `devcontainer.json`
 features can be referred relative path that contain `devcontainer-feature.json` (see [document](https://containers.dev/implementors/features/#referencing-a-feature)).
 - [ ] select feature and write `./src/` instead of `ghcr.io/hayas1/devcontainer-features/`.
-  - such as `"ghcr.io/hayas1/devcontainer-features/feature": {}` to `"./src/feature": {}`
+  - such as `"ghcr.io/hayas1/devcontainer-features/feature": {}` to`"./src/feature": {}`
 
 if all feature, use `sed 's,ghcr.io/hayas1/devcontainer-features/,./src/,g' -i ./devcontainer.json`.
 
