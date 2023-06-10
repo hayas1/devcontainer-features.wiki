@@ -1,1 +1,2 @@
-Welcome to the devcontainer-features wiki!
+# How to add new feature?
+see [[How to add new feature|How to add new feature]] page.
