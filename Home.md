@@ -1,2 +1,2 @@
-# How to add new feature?
-see [[How to add new feature|How to add new feature]] page.
+# what
+Runbook of https://github.com/hayas1/devcontainer-features repository.
